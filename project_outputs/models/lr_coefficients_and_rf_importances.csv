@@ -1,0 +1,11 @@
+,LR coefficient,RF importance
+Absences,-0.837,0.8242
+Age,-0.008,0.0104
+Extracurricular,0.1908,0.0099
+Music,0.1501,0.0066
+ParentalEducation,0.0037,0.0107
+ParentalSupport,0.1684,0.0374
+Sports,0.2012,0.0097
+StudyTimeWeekly,0.1677,0.0711
+Tutoring,0.2504,0.0165
+Volunteering,-0.0024,0.0034

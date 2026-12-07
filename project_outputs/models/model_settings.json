@@ -1,0 +1,83 @@
+{
+  "project_name": "Student Performance Prediction",
+  "step": "Step 5 \u2013 Implement selected models",
+  "owner": "Royce Jamerson",
+  "prepared_by": "Eric Castellon",
+  "status": "Initial results \u2014 pending group review",
+  "target": "GPA",
+  "models": [
+    "Mean baseline",
+    "Linear Regression",
+    "Decision Tree",
+    "Random Forest"
+  ],
+  "cv": {
+    "type": "KFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "tuning_metric": "RMSE",
+  "param_grids": {
+    "Decision Tree": {
+      "max_depth": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        5,
+        10,
+        20,
+        50
+      ]
+    },
+    "Random Forest": {
+      "max_depth": [
+        6,
+        10,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        5,
+        10
+      ],
+      "max_features": [
+        1.0,
+        0.5,
+        "sqrt"
+      ]
+    }
+  },
+  "tuned_params": {
+    "Decision Tree": {
+      "max_depth": 8,
+      "min_samples_leaf": 5
+    },
+    "Random Forest": {
+      "max_depth": null,
+      "max_features": 0.5,
+      "min_samples_leaf": 1
+    }
+  },
+  "tuned_params_without_absences": {
+    "Decision Tree": {
+      "max_depth": 4,
+      "min_samples_leaf": 20
+    },
+    "Random Forest": {
+      "max_depth": 6,
+      "max_features": "sqrt",
+      "min_samples_leaf": 10
+    }
+  },
+  "test_set_used": false,
+  "shared_code": "src/models.py -> build_pipelines(features, tuned_params)",
+  "sklearn_version": "1.6.1"
+}
