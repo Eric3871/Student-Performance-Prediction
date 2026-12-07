@@ -1,0 +1,11 @@
+,Raw-scale coefficient,Rank by size (raw),Standardized coefficient,Rank by size (standardized)
+Absences,-0.0995,6,-0.837,1
+Tutoring,0.2578,1,0.2504,2
+Sports,0.1849,3,0.2012,3
+Extracurricular,0.1896,2,0.1908,4
+ParentalSupport,0.1479,5,0.1684,5
+StudyTimeWeekly,0.0291,7,0.1677,6
+Music,0.152,4,0.1501,7
+Age,-0.0056,8,-0.008,8
+ParentalEducation,0.0004,10,0.0037,9
+Volunteering,-0.0051,9,-0.0024,10
