@@ -1,0 +1,9 @@
+
+- Best regression model: Linear Regression, test RMSE 0.197, MAE 0.155, R2 0.953.
+  Mean baseline RMSE 0.910; reduction 78%.
+- Overfitting (train R2 vs test R2): Linear Regression 0.954 vs 0.953; Decision Tree (depth 5) 0.897 vs 0.868; Random Forest 0.968 vs 0.926
+  CV RMSE: Linear Regression 0.197; Decision Tree (depth 5) 0.328; Random Forest 0.245
+- Top linear coefficients: Tutoring (+0.258), Extracurricular (+0.190), Sports (+0.185)
+  Top Random Forest features: Absences (0.880), StudyTimeWeekly (0.052), ParentalSupport (0.031)
+- Classification: best AUC Logistic Regression 0.991; CV AUC mean 0.989;
+  at-risk recall 0.93, precision 0.97.

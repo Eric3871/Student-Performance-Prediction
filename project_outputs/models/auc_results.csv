@@ -1,0 +1,4 @@
+Model,AUC
+Logistic Regression,0.9910014005602241
+Decision Tree,0.9740371148459384
+Random Forest,0.9883928571428571
